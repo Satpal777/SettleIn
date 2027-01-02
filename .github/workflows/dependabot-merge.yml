@@ -26,7 +26,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           LOCK: bun.lock
           PROJECT: settle-in
-          DOMAIN: settlein.satpal.cloud
+          DOMAIN: settlein.satpal.io
         run: |
           node --input-type=module <<'POLICY'
           // No checkout, artifacts, package installs or PR code in this job.
